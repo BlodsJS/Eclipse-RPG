@@ -392,7 +392,7 @@ void display_panel(const std::string& title, const std::vector<std::string>& lin
     std::cout << border << "\n";
 }
 
-void display_character(Character character){
+void display_character(const Character& character){
 
     display_panel("CHARACTER STATUS", {
         "Name: " + character.name,
@@ -404,7 +404,7 @@ void display_character(Character character){
     });
 }
 
-void display_enemy(Entity enemy){
+void display_enemy(const Entity& enemy){
     display_panel("ENEMY STATUS", {
         "Name: " + enemy.name,
         "HP: " + std::to_string(enemy.hp) + "/" + std::to_string(enemy.max_hp),
